@@ -1,0 +1,14 @@
+{
+  "name": "te-vitest-demo",
+  "version": "1.0.0",
+  "description": "Hands-on Buildkite Test Engine lab: Vitest (JavaScript)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "buildkite-test-collector": "^1.7.3",
+    "vitest": "^2.1.8"
+  }
+}
